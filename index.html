@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turn Your Handwriting Into Assured Earnings | Vishav Book</title>
+  <meta name="description" content="Earn ₹25,000 – ₹35,000 per project from home with verified handwriting work. Daily payouts via Bank/UPI." />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1112199981578714');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1112199981578714&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --teal: #0D9488;
+      --teal-dark: #0F766E;
+      --teal-light: #CCFBF1;
+      --glass-bg: rgba(255, 255, 255, 0.78);
+      --glass-border: rgba(226, 232, 240, 0.9);
+      --glass-shadow: 0 12px 35px rgba(15, 23, 42, 0.06);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text-main);
+      font-family: 'Hind', sans-serif;
+      line-height: 1.6;
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(13, 148, 136, 0.05) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(13, 148, 136, 0.04) 0px, transparent 50%);
+    }
+
+    a { text-decoration: none; color: inherit; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    .container { width: min(1160px, calc(100% - 36px)); margin: 0 auto; }
+    .container-wide { width: min(1280px, calc(100% - 36px)); margin: 0 auto; }
+
+    /* 3D & 10D Button Effects */
+    .btn-3d {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 13px 26px;
+      border-radius: 9px;
+      color: #FFFFFF;
+      background: linear-gradient(135deg, #0D9488 0%, #0F766E 100%);
+      border: 1px solid #14B8A6;
+      box-shadow: 0 5px 0 #0A504B, 0 12px 24px rgba(13, 148, 136, 0.35);
+      position: relative;
+      overflow: hidden;
+      transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+      cursor: pointer;
+    }
+
+    /* 10D Shimmer Sweep Effect */
+    .btn-3d::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -60%;
+      width: 40%;
+      height: 200%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: rotate(25deg);
+      animation: sheen 3.2s infinite;
+    }
+
+    @keyframes sheen {
+      0% { left: -60%; }
+      30%, 100% { left: 140%; }
+    }
+
+    .btn-3d:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 7px 0 #0A504B, 0 16px 28px rgba(13, 148, 136, 0.45);
+    }
+
+    .btn-3d:active {
+      transform: translateY(4px);
+      box-shadow: 0 1px 0 #0A504B, 0 4px 10px rgba(13, 148, 136, 0.2);
+    }
+
+    .btn-outline-3d {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.03em;
+      padding: 13px 24px;
+      border-radius: 9px;
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid #CBD5E1;
+      box-shadow: 0 4px 0 #94A3B8, 0 8px 18px rgba(0, 0, 0, 0.05);
+      transition: all 0.15s ease;
+    }
+
+    .btn-outline-3d:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 0 #94A3B8;
+    }
+
+    .btn-outline-3d:active {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 #94A3B8;
+    }
+
+    /* Glass Panels */
+    .glass-card {
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      box-shadow: var(--glass-shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .glass-card:hover {
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.09);
+    }
+
+    /* Site Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    }
+
+    .nav-shell {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 19px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .brand b { color: var(--teal); }
+
+    .nav-links { display: flex; align-items: center; gap: 24px; }
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--teal); }
+
+    /* Hero Section */
+    .hero {
+      padding: 70px 0 50px;
+      text-align: center;
+      position: relative;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background: var(--teal-light);
+      color: var(--teal-dark);
+      border-radius: 99px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      border: 1px solid rgba(13, 148, 136, 0.2);
+    }
+
+    .badge-pill i {
+      width: 7px;
+      height: 7px;
+      background: var(--teal);
+      border-radius: 50%;
+      animation: pulse 1.6s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    .hero h1 {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(34px, 5.2vw, 58px);
+      line-height: 1.1;
+      margin: 22px 0 16px;
+      color: var(--text-main);
+    }
+
+    .hero h1 span {
+      color: var(--teal);
+      background: linear-gradient(135deg, #0D9488 0%, #0F766E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 28px;
+      font-size: 16px;
+      color: var(--text-muted);
+    }
+
+    .hero-ctas {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .trust-bar {
+      margin: 34px auto 0;
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      padding: 12px 24px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .trust-bar span b { color: var(--teal); }
+
+    /* Running Ticker */
+    .ticker {
+      background: #0F172A;
+      color: #F8FAFC;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 12px 0;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.05em;
+    }
+    .ticker-track {
+      display: inline-block;
+      animation: marquee 24s linear infinite;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Section Headings */
+    .section { padding: 75px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 40px;
+    }
+    .section-head h2 {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(26px, 3.8vw, 40px);
+      line-height: 1.18;
+      margin-top: 12px;
+    }
+    .section-head p {
+      color: var(--text-muted);
+      margin-top: 10px;
+      font-size: 15px;
+    }
+
+    /* Proof Slider */
+    .proof-slider-wrapper {
+      position: relative;
+      overflow: hidden;
+      padding: 10px 0;
+    }
+    .proof-slider {
+      display: flex;
+      gap: 18px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding-bottom: 12px;
+    }
+    .proof-slider::-webkit-scrollbar { display: none; }
+
+    .proof-card {
+      flex: 0 0 240px;
+      scroll-snap-align: center;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+      background: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.2s;
+    }
+    .proof-card:hover { transform: translateY(-4px); }
+    .proof-card img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      display: block;
+    }
+    .proof-badge {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      right: 10px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      padding: 7px;
+      border-radius: 6px;
+      font-size: 11px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* Video Reviews Grid */
+    .videos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+    }
+    .video-item {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 9 / 16;
+      background: #000;
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+      cursor: pointer;
+    }
+    .video-item video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .video-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(0,0,0,0.85) 0%, transparent 60%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 12px;
+      color: #FFF;
+    }
+    .video-overlay h4 {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 13px;
+    }
+    .video-overlay span {
+      font-size: 11px;
+      color: #94A3B8;
+    }
+    .video-overlay .payout-tag {
+      background: var(--teal);
+      color: #FFF;
+      padding: 3px 7px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      width: fit-content;
+    }
+    .play-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(8px);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFF;
+      font-size: 18px;
+    }
+
+    /* Steps Grid */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .step-box {
+      padding: 28px 24px;
+    }
+    .step-num {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 32px;
+      color: var(--teal);
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+    .step-box h3 {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .step-box p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* Plans Grid */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+    .plan-card {
+      padding: 32px 26px;
+      text-align: center;
+      position: relative;
+    }
+    .plan-card.popular {
+      border: 2px solid var(--teal);
+      transform: scale(1.02);
+    }
+    .popular-tag {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--teal);
+      color: #FFF;
+      padding: 4px 12px;
+      border-radius: 99px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 10px;
+    }
+    .plan-card h3 {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+    .plan-price {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 36px;
+      color: var(--teal);
+      margin: 14px 0 20px;
+    }
+    .plan-card ul {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .plan-card ul li {
+      margin-bottom: 10px;
+      display: flex;
+      gap: 8px;
+    }
+    .plan-card ul li::before {
+      content: '✓';
+      color: var(--teal);
+      font-weight: bold;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      padding: 18px 22px;
+      cursor: pointer;
+    }
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .faq-answer {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--text-muted);
+      display: none;
+      line-height: 1.6;
+    }
+    .faq-item.active .faq-answer { display: block; }
+    .faq-item.active .faq-arrow { transform: rotate(180deg); }
+    .faq-arrow { transition: transform 0.2s ease; }
+
+    /* Modals */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal.active { display: flex; }
+    .modal-content {
+      position: relative;
+      max-width: 440px;
+      width: 100%;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #000;
+    }
+    .modal-content img, .modal-content video {
+      width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      display: block;
+    }
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(0,0,0,0.6);
+      color: #FFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      z-index: 10;
+    }
+
+    /* Sticky Bottom Bar for Mobile */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: 12px 20px;
+      border-top: 1px solid var(--glass-border);
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.06);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 90;
+    }
+    .sticky-bar-info b { font-size: 13px; display: block; color: var(--text-main); }
+    .sticky-bar-info small { font-size: 11px; color: var(--teal); font-weight: 600; }
+
+    /* Footer */
+    footer {
+      padding: 40px 0 90px;
+      text-align: center;
+      border-top: 1px solid var(--glass-border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero h1 { font-size: 34px; }
+      .proof-card { flex: 0 0 210px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="#" class="brand">✍️ VISHAV <b>BOOK</b></a>
+      <nav class="nav-links">
+        <a href="#proofs">Proof</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#how">How It Works</a>
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="https://t.me/+iuiIhKp-xFRkMTVl" target="_blank" class="btn-3d">APPLY NOW ✈️</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="badge-pill"><i /> 100% VERIFIED GOVT REGISTERED PLATFORM</div>
+      <h1>TURN YOUR HANDWRITING INTO <br /><span>ASSURED EARNINGS</span></h1>
+      <p>Earn ₹25,000 – ₹35,000 per project writing on ruled sheets from home. Genuine assignments with assured direct UPI/Bank payouts across India.</p>
+      
+      <div class="hero-ctas">
+        <a href="https://t.me/+iuiIhKp-xFRkMTVl" target="_blank" class="btn-3d">APPLY FOR PROJECT ✈️</a>
+        <a href="#plans" class="btn-outline-3d">VIEW PLANS</a>
+      </div>
+
+      <div class="trust-bar glass-card">
+        <span>✓ <b>Zero Experience Needed</b></span>
+        <span>•</span>
+        <span>✓ <b>Daily Assured Payouts</b></span>
+        <span>•</span>
+        <span>✓ <b>Flexible Work Hours</b></span>
+        <span>•</span>
+        <span>✓ <b>Pan-India Delivery</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee Ticker -->
+  <div class="ticker">
+    <div class="ticker-track">
+      ⚡ DAILY BANK & UPI TRANSFERS &bull; 🔒 100% VERIFIED PROJECTS &bull; 🏡 WORK FLEXIBLY FROM HOME &bull; 📦 PAN-INDIA MATERIAL DISPATCH &bull; 👥 15,000+ ACTIVE WRITERS &bull; ⚡ DAILY BANK & UPI TRANSFERS &bull; 🔒 100% VERIFIED PROJECTS &bull; 🏡 WORK FLEXIBLY FROM HOME &bull; 📦 PAN-INDIA MATERIAL DISPATCH &bull; 👥 15,000+ ACTIVE WRITERS &bull;
+    </div>
+  </div>
+
+  <!-- Real Payment Proofs -->
+  <section class="section" id="proofs">
+    <div class="container">
+      <div class="section-head">
+        <div class="badge-pill"><i /> VERIFIED BANK RECEIPTS</div>
+        <h2>REAL WRITER PAYMENT SCREENSHOTS</h2>
+        <p>Direct UPI transfers to verified writers. Tap on any receipt screenshot to inspect the transaction details.</p>
+      </div>
+
+      <div class="proof-slider-wrapper">
+        <div class="proof-slider" id="proofSlider">
+          <div class="proof-card" onclick="openProofModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/db274143-0a52-42c6-9e0f-51e1652dd2e3/00.jpg')">
+            <img src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/db274143-0a52-42c6-9e0f-51e1652dd2e3/00.jpg" alt="Pooja Gupta ₹41,500" loading="lazy" />
+            <div class="proof-badge">🔍 Tap to Enlarge (₹41,500)</div>
+          </div>
+          <div class="proof-card" onclick="openProofModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/be71bcbf-8699-4eef-9983-f58c2f6d22ac/01.jpg')">
+            <img src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/be71bcbf-8699-4eef-9983-f58c2f6d22ac/01.jpg" alt="Anamika ₹39,500" loading="lazy" />
+            <div class="proof-badge">🔍 Tap to Enlarge (₹39,500)</div>
+          </div>
+          <div class="proof-card" onclick="openProofModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/a4082b8c-3ec0-4e37-bcee-736adca23740/02.jpg')">
+            <img src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/a4082b8c-3ec0-4e37-bcee-736adca23740/02.jpg" alt="Bharti ₹36,500" loading="lazy" />
+            <div class="proof-badge">🔍 Tap to Enlarge (₹36,500)</div>
+          </div>
+          <div class="proof-card" onclick="openProofModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/5fe17ed4-67e0-4328-b092-2f2c1a78aa34/03.jpg')">
+            <img src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/5fe17ed4-67e0-4328-b092-2f2c1a78aa34/03.jpg" alt="Anjali ₹34,500" loading="lazy" />
+            <div class="proof-badge">🔍 Tap to Enlarge (₹34,500)</div>
+          </div>
+          <div class="proof-card" onclick="openProofModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/ae066d26-b323-46e1-ba72-38a33f3c517f/04.jpg')">
+            <img src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/ae066d26-b323-46e1-ba72-38a33f3c517f/04.jpg" alt="Divya ₹31,500" loading="lazy" />
+            <div class="proof-badge">🔍 Tap to Enlarge (₹31,500)</div>
+          </div>
+          <div class="proof-card" onclick="openProofModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/c4be7deb-4a93-4a2a-9283-3b0729d4d555/05.jpg')">
+            <img src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/c4be7deb-4a93-4a2a-9283-3b0729d4d555/05.jpg" alt="Hemant ₹29,500" loading="lazy" />
+            <div class="proof-badge">🔍 Tap to Enlarge (₹29,500)</div>
+          </div>
+          <div class="proof-card" onclick="openProofModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/71fae8a7-6702-48e4-9ff6-942b5ed56c1c/06.jpg')">
+            <img src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/71fae8a7-6702-48e4-9ff6-942b5ed56c1c/06.jpg" alt="Swati ₹27,600" loading="lazy" />
+            <div class="proof-badge">🔍 Tap to Enlarge (₹27,600)</div>
+          </div>
+          <div class="proof-card" onclick="openProofModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/c58995db-8655-4cc3-8ff2-33eb18a6f2f4/07.jpg')">
+            <img src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/c58995db-8655-4cc3-8ff2-33eb18a6f2f4/07.jpg" alt="Tanisha ₹12,500" loading="lazy" />
+            <div class="proof-badge">🔍 Tap to Enlarge (₹12,500)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Reviews -->
+  <section class="section" id="reviews" style="background: var(--bg-soft);">
+    <div class="container-wide">
+      <div class="section-head">
+        <div class="badge-pill"><i /> VERIFIED WRITER STORIES</div>
+        <h2>HEAR FROM REAL STUDENTS & HOMEMAKERS</h2>
+        <p>Click on any video story to hear how our writers earn reliably every single week.</p>
+      </div>
+
+      <div class="videos-grid">
+        <div class="video-item" onclick="openVideoModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/3979ba43-60d4-41e4-9fdc-a10a362ed9f8/08.mp4')">
+          <video src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/3979ba43-60d4-41e4-9fdc-a10a362ed9f8/08.mp4" muted loop playsinline></video>
+          <div class="play-icon">▶</div>
+          <div class="video-overlay">
+            <div class="payout-tag">₹22,000 Payout</div>
+            <h4>Priya Sharma</h4>
+            <span>Pune &bull; Homemaker</span>
+          </div>
+        </div>
+
+        <div class="video-item" onclick="openVideoModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/bfb236ca-46c5-4841-a85b-40f55c718b6d/09.mp4')">
+          <video src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/bfb236ca-46c5-4841-a85b-40f55c718b6d/09.mp4" muted loop playsinline></video>
+          <div class="play-icon">▶</div>
+          <div class="video-overlay">
+            <div class="payout-tag">₹10,000 Payout</div>
+            <h4>Aman Verma</h4>
+            <span>Lucknow &bull; Student</span>
+          </div>
+        </div>
+
+        <div class="video-item" onclick="openVideoModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/27f9d581-32af-4013-8530-1a97e7e78e7e/10.mp4')">
+          <video src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/27f9d581-32af-4013-8530-1a97e7e78e7e/10.mp4" muted loop playsinline></video>
+          <div class="play-icon">▶</div>
+          <div class="video-overlay">
+            <div class="payout-tag">₹45,000 Payout</div>
+            <h4>Sneha Patel</h4>
+            <span>Ahmedabad &bull; Freelancer</span>
+          </div>
+        </div>
+
+        <div class="video-item" onclick="openVideoModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/4ea79d69-fa8f-483f-9bfa-4036f9568d30/11.mp4')">
+          <video src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/4ea79d69-fa8f-483f-9bfa-4036f9568d30/11.mp4" muted loop playsinline></video>
+          <div class="play-icon">▶</div>
+          <div class="video-overlay">
+            <div class="payout-tag">₹22,000 Payout</div>
+            <h4>Rahul Deshmukh</h4>
+            <span>Nagpur &bull; Professional</span>
+          </div>
+        </div>
+
+        <div class="video-item" onclick="openVideoModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/84bb4d73-3f49-4fac-834d-fce9017b8030/12.mp4')">
+          <video src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/84bb4d73-3f49-4fac-834d-fce9017b8030/12.mp4" muted loop playsinline></video>
+          <div class="play-icon">▶</div>
+          <div class="video-overlay">
+            <div class="payout-tag">₹45,000 Payout</div>
+            <h4>Ananya Roy</h4>
+            <span>Kolkata &bull; Teacher</span>
+          </div>
+        </div>
+
+        <div class="video-item" onclick="openVideoModal('https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/094aa641-e486-4ac6-9e99-bd8d4723b75b/13.mp4')">
+          <video src="https://magic-landing-pages-94.lovable.app/__l5e/assets-v1/094aa641-e486-4ac6-9e99-bd8d4723b75b/13.mp4" muted loop playsinline></video>
+          <div class="play-icon">▶</div>
+          <div class="video-overlay">
+            <div class="payout-tag">₹22,000 Payout</div>
+            <h4>Kavita Nair</h4>
+            <span>Kochi &bull; Homemaker</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-head">
+        <div class="badge-pill"><i /> SIMPLE PROCESS</div>
+        <h2>START WORKING IN 3 SIMPLE STEPS</h2>
+        <p>No complicated setups. Receive your kit, write neatly, and get paid straight to your bank.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="glass-card step-box">
+          <div class="step-num">01</div>
+          <h3>Select Project Plan</h3>
+          <p>Pick a handwriting tier matching your writing speed and daily availability.</p>
+        </div>
+        <div class="glass-card step-box">
+          <div class="step-num">02</div>
+          <h3>Receive Project Kit</h3>
+          <p>Project material and clear instructions are dispatched straight to your doorstep.</p>
+        </div>
+        <div class="glass-card step-box">
+          <div class="step-num">03</div>
+          <h3>Submit & Get Paid</h3>
+          <p>Deliver your completed handwritten pages and receive your instant payout via UPI or IMPS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Plans -->
+  <section class="section" id="plans" style="background: var(--bg-soft);">
+    <div class="container">
+      <div class="section-head">
+        <div class="badge-pill"><i /> ASSURED EARNING PLANS</div>
+        <h2>CHOOSE YOUR PROJECT TIER</h2>
+        <p>Select your tier to secure today's active project batch.</p>
+      </div>
+
+      <div class="plans-grid">
+        <div class="glass-card plan-card">
+          <h3>Starter Plan</h3>
+          <p style="font-size: 13px; color: var(--text-muted);">Ideal for part-time writers</p>
+          <div class="plan-price">₹15,000<span>/project</span></div>
+          <ul>
+            <li>50 Handwriting Pages</li>
+            <li>12 Days Completion Window</li>
+            <li>Direct Bank/UPI Transfer</li>
+            <li>Full Project Material Provided</li>
+          </ul>
+          <a href="https://t.me/+iuiIhKp-xFRkMTVl" target="_blank" class="btn-3d" style="width: 100%;">START NOW ✈️</a>
+        </div>
+
+        <div class="glass-card plan-card popular">
+          <div class="popular-tag">MOST POPULAR</div>
+          <h3>Standard Plan</h3>
+          <p style="font-size: 13px; color: var(--text-muted);">Best value for regular earnings</p>
+          <div class="plan-price">₹25,000<span>/project</span></div>
+          <ul>
+            <li>100 Handwriting Pages</li>
+            <li>18 Days Completion Window</li>
+            <li>Guaranteed Payout Within 24h</li>
+            <li>Doorstep Courier Kit Included</li>
+          </ul>
+          <a href="https://t.me/+iuiIhKp-xFRkMTVl" target="_blank" class="btn-3d" style="width: 100%;">START NOW ✈️</a>
+        </div>
+
+        <div class="glass-card plan-card">
+          <h3>Premium Tier</h3>
+          <p style="font-size: 13px; color: var(--text-muted);">For experienced handwriting artists</p>
+          <div class="plan-price">₹45,000<span>/project</span></div>
+          <ul>
+            <li>200 Handwriting Pages</li>
+            <li>28 Days Completion Window</li>
+            <li>Priority VIP Support & Verification</li>
+            <li>Bonus Rewards on Fast Delivery</li>
+          </ul>
+          <a href="https://t.me/+iuiIhKp-xFRkMTVl" target="_blank" class="btn-3d" style="width: 100%;">START NOW ✈️</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="badge-pill"><i /> GOT QUESTIONS?</div>
+        <h2>FREQUENTLY ASKED QUESTIONS</h2>
+        <p>Everything you need to know about starting your handwriting project.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="glass-card faq-item active" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Can I do this work from home on notebook paper?</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-answer">
+            Yes! All assignments are 100% handwriting tasks. You write on standard project ruled sheets or notebooks provided directly in your project kit from the comfort of your home.
+          </div>
+        </div>
+
+        <div class="glass-card faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>How and when do I receive payment?</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-answer">
+            Payouts are credited directly to your Bank Account (via IMPS/NEFT) or UPI ID within 24 hours of project submission and verification.
+          </div>
+        </div>
+
+        <div class="glass-card faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>Is there any qualification or degree requirement?</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-answer">
+            No educational degree is needed. Anyone with neat, legible, and clear handwriting is eligible to earn.
+          </div>
+        </div>
+
+        <div class="glass-card faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question">
+            <span>How do I receive my assignment material?</span>
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-answer">
+            Once allotted, physical project materials are dispatched directly to your address via courier, alongside digital copies in your online portal.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Bottom Bar (Mobile) -->
+  <div class="sticky-bar">
+    <div class="sticky-bar-info">
+      <b>Earn ₹25k - ₹35k/mo</b>
+      <small>Limited Slots Today</small>
+    </div>
+    <a href="https://t.me/+iuiIhKp-xFRkMTVl" target="_blank" class="btn-3d">JOIN TELEGRAM ✈️</a>
+  </div>
+
+  <!-- Image Modal -->
+  <div class="modal" id="proofModal" onclick="closeModal('proofModal')">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('proofModal')">&times;</button>
+      <img id="modalImg" src="" alt="Payment Receipt" />
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div class="modal" id="videoModal" onclick="closeVideoModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeVideoModal()">&times;</button>
+      <video id="modalVideo" src="" controls autoplay playsinline></video>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Vishav Book. All rights reserved. Government Registered Handwriting Project Platform.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleFaq(el) {
+      el.classList.toggle('active');
+    }
+
+    function openProofModal(src) {
+      document.getElementById('modalImg').src = src;
+      document.getElementById('proofModal').classList.add('active');
+    }
+
+    function openVideoModal(src) {
+      const v = document.getElementById('modalVideo');
+      v.src = src;
+      v.play();
+      document.getElementById('videoModal').classList.add('active');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('active');
+    }
+
+    function closeVideoModal() {
+      const v = document.getElementById('modalVideo');
+      v.pause();
+      v.src = '';
+      document.getElementById('videoModal').classList.remove('active');
+    }
+  </script>
+</body>
+</html>
